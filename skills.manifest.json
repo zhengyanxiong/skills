@@ -831,8 +831,8 @@
     "grill-with-docs": {
       "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "447ca70872026d5b79d6073a546dac082117fed7",
         "path": "skills/engineering/grill-with-docs",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -842,8 +842,8 @@
     "grilling": {
       "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
         "path": "skills/productivity/grilling",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -1558,8 +1558,8 @@
     "teach": {
       "description": "Teach the user a new skill or concept, within this workspace.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "ad5400b930b297b0c0cb231ff1ffe42a7da666aa",
         "path": "skills/productivity/teach",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -1615,8 +1615,8 @@
     "triage": {
       "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
         "path": "skills/engineering/triage",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -1831,8 +1831,8 @@
     "writing-for-agents": {
       "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "321658273cb1d20b76026717d027d505790106d4",
         "path": "skills/productivity/writing-for-agents",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",

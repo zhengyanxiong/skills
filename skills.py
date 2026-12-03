@@ -532,8 +532,18 @@ def ensure_source_repo(root: Path, source: dict[str, Any]) -> Path:
     return cache
 
 
+def _resolve_ref(ref: str) -> str:
+    """fetch 只更新 origin/<ref>，本地 ref 停在旧 commit；用 origin/<ref> 拿最新。
+
+    完整 40 位 sha 或已带 origin//refs/ 前缀的 ref 原样返回。
+    """
+    if ref and not ref.startswith(("origin/", "refs/")) and not re.fullmatch(r"[0-9a-f]{40}", ref):
+        return f"origin/{ref}"
+    return ref
+
+
 def latest_path_commit(repo_dir: Path, ref: str, source_path: str) -> str:
-    result = run_git(repo_dir, "log", "-1", "--format=%H", ref, "--", source_path)
+    result = run_git(repo_dir, "log", "-1", "--format=%H", _resolve_ref(ref), "--", source_path)
     commit = result.stdout.strip()
     if not commit:
         raise FileNotFoundError(source_path)
@@ -769,7 +779,7 @@ def copy_source_path(repo_dir: Path, ref: str, source_path: str, destination: Pa
                 shutil.rmtree(item)
             else:
                 item.unlink()
-    run_git(repo_dir, "checkout", ref, "--", source_path)
+    run_git(repo_dir, "checkout", _resolve_ref(ref), "--", source_path)
     if not (source_dir / "SKILL.md").is_file():
         raise FileNotFoundError(f"{source_path}/SKILL.md")
     # Atomic replace: copy into temp dir first, then move into place so a
