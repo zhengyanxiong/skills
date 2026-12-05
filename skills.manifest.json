@@ -387,6 +387,17 @@
         "type": "local"
       }
     },
+    "caveman": {
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+      "source": {
+        "last_checked_at": "2026-12-05T01:29:04Z",
+        "last_commit": "7d76b13b00c6",
+        "path": "skills/caveman",
+        "ref": "main",
+        "repo": "https://github.com/JuliusBrussee/caveman.git",
+        "type": "git"
+      }
+    },
     "ci-cd-and-automation": {
       "source": {
         "last_checked_at": "2026-11-01T14:09:41Z",
@@ -1173,6 +1184,17 @@
         "path": "skills/planning-and-task-breakdown",
         "ref": "main",
         "repo": "https://github.com/addyosmani/agent-skills.git",
+        "type": "git"
+      }
+    },
+    "ponytail": {
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.",
+      "source": {
+        "last_checked_at": "2026-12-05T01:29:04Z",
+        "last_commit": "df9e89941d50",
+        "path": "skills/ponytail",
+        "ref": "main",
+        "repo": "https://github.com/DietrichGebert/ponytail.git",
         "type": "git"
       }
     },
