@@ -1634,6 +1634,17 @@
         "type": "git"
       }
     },
+    "to-tickets": {
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "source": {
+        "last_checked_at": "2026-12-07T00:38:14Z",
+        "last_commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+        "path": "skills/engineering/to-tickets",
+        "ref": "main",
+        "repo": "https://github.com/mattpocock/skills.git",
+        "type": "git"
+      }
+    },
     "triage": {
       "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
       "source": {
