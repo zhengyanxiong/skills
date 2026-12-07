@@ -1840,6 +1840,17 @@
         "type": "git"
       }
     },
+    "wayfinder": {
+      "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+      "source": {
+        "last_checked_at": "2026-12-07T00:39:19Z",
+        "last_commit": "e007eb33b5fe650cfbadfac8568a49e453a6204a",
+        "path": "skills/engineering/wayfinder",
+        "ref": "main",
+        "repo": "https://github.com/mattpocock/skills.git",
+        "type": "git"
+      }
+    },
     "web-artifacts-builder": {
       "source": {
         "last_checked_at": "",
