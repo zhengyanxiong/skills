@@ -184,7 +184,7 @@
       }
     },
     "agent-browser": {
-      "description": "给 agent 的浏览器自动化 CLI：Chrome/Chromium over CDP，输出无障碍树快照 + 紧凑 @eN 元素引用。支持 Electron 应用、Slack 自动化、探索式测试、Vercel Sandbox 与 AWS Bedrock AgentCore 云浏览器。SKILL.md 是发现桩，实际内容按版本从 CLI 拉取。",
+      "description": "\u7ed9 agent \u7684\u6d4f\u89c8\u5668\u81ea\u52a8\u5316 CLI\uff1aChrome/Chromium over CDP\uff0c\u8f93\u51fa\u65e0\u969c\u788d\u6811\u5feb\u7167 + \u7d27\u51d1 @eN \u5143\u7d20\u5f15\u7528\u3002\u652f\u6301 Electron \u5e94\u7528\u3001Slack \u81ea\u52a8\u5316\u3001\u63a2\u7d22\u5f0f\u6d4b\u8bd5\u3001Vercel Sandbox \u4e0e AWS Bedrock AgentCore \u4e91\u6d4f\u89c8\u5668\u3002SKILL.md \u662f\u53d1\u73b0\u6869\uff0c\u5b9e\u9645\u5185\u5bb9\u6309\u7248\u672c\u4ece CLI \u62c9\u53d6\u3002",
       "source": {
         "last_checked_at": "2026-11-10T00:31:38.240296+00:00",
         "last_commit": "e7519957b9067c541825afa21a792fbe1f483047",
@@ -219,7 +219,7 @@
       }
     },
     "agent-reach": {
-      "description": "Cross-platform internet content router for 13 platforms (X/Twitter, B站, Reddit, V2EX, 小红书, LinkedIn, YouTube, GitHub, RSS, 雪球 etc). Routes between OpenCLI / per-platform CLIs / API backends.",
+      "description": "Cross-platform internet content router for 13 platforms (X/Twitter, B\u7ad9, Reddit, V2EX, \u5c0f\u7ea2\u4e66, LinkedIn, YouTube, GitHub, RSS, \u96ea\u7403 etc). Routes between OpenCLI / per-platform CLIs / API backends.",
       "source": {
         "last_checked_at": "2026-11-01T14:09:41Z",
         "last_commit": "fc24fb699badb4509d96261f2a748f11154eb5e1",
@@ -256,6 +256,50 @@
         "type": "git"
       }
     },
+    "animate": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
+    "animate-expo": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
+    "animation-performance": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
+    "animation-vocabulary": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
     "api-and-interface-design": {
       "source": {
         "last_checked_at": "2026-11-01T14:09:41Z",
@@ -263,6 +307,28 @@
         "path": "skills/api-and-interface-design",
         "ref": "main",
         "repo": "https://github.com/addyosmani/agent-skills.git",
+        "type": "git"
+      }
+    },
+    "apple-design": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
+    "ask-emil": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -274,6 +340,17 @@
         "path": "skills/engineering/ask-matt",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
+        "type": "git"
+      }
+    },
+    "ask-sonner": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -344,6 +421,17 @@
         "type": "git"
       }
     },
+    "break-ui": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
     "browser-testing-with-devtools": {
       "source": {
         "last_checked_at": "2026-11-01T14:09:41Z",
@@ -385,6 +473,28 @@
       "description": "Analyze runtime logs to detect error patterns, JVM/GC issues, performance bottlenecks, and health score. Diagnose OOM, Full GC, slow operations, cascading failures, and regression signals. Generate structured improvement plans. Works with Docker, log files, and stdin.",
       "source": {
         "type": "local"
+      }
+    },
+    "caveman": {
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+      "source": {
+        "last_checked_at": "2026-12-05T01:29:04Z",
+        "last_commit": "7d76b13b00c6",
+        "path": "skills/caveman",
+        "ref": "main",
+        "repo": "https://github.com/JuliusBrussee/caveman.git",
+        "type": "git"
+      }
+    },
+    "choreograph": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
       }
     },
     "ci-cd-and-automation": {
@@ -561,7 +671,7 @@
       }
     },
     "diagram-design": {
-      "description": "品牌化图表生成（v2.6）：45+ 种图表类型（架构/时序/状态机/ERD/桑基/鱼骨/Wardley/甘特/热力等）输出 HTML/SVG/PNG，支持 .drawio / Mermaid / .excalidraw / PlantUML 导入。附 224 个示例 HTML 作为视觉参考。",
+      "description": "\u54c1\u724c\u5316\u56fe\u8868\u751f\u6210\uff08v2.6\uff09\uff1a45+ \u79cd\u56fe\u8868\u7c7b\u578b\uff08\u67b6\u6784/\u65f6\u5e8f/\u72b6\u6001\u673a/ERD/\u6851\u57fa/\u9c7c\u9aa8/Wardley/\u7518\u7279/\u70ed\u529b\u7b49\uff09\u8f93\u51fa HTML/SVG/PNG\uff0c\u652f\u6301 .drawio / Mermaid / .excalidraw / PlantUML \u5bfc\u5165\u3002\u9644 224 \u4e2a\u793a\u4f8b HTML \u4f5c\u4e3a\u89c6\u89c9\u53c2\u8003\u3002",
       "source": {
         "last_checked_at": "2026-11-11T00:35:56.135589+00:00",
         "last_commit": "f2496acbde9f45ccb55c24d4f75210c8a1355df8",
@@ -662,7 +772,7 @@
       }
     },
     "domain-modeling": {
-      "description": "主动构建/打磨项目的 domain model。维护 GLOSSARY.md + docs/adr/。四个核心动作：术语冲突检测、模糊词精确化、边界场景 stress-test、代码与口述矛盾浮现。",
+      "description": "\u4e3b\u52a8\u6784\u5efa/\u6253\u78e8\u9879\u76ee\u7684 domain model\u3002\u7ef4\u62a4 GLOSSARY.md + docs/adr/\u3002\u56db\u4e2a\u6838\u5fc3\u52a8\u4f5c\uff1a\u672f\u8bed\u51b2\u7a81\u68c0\u6d4b\u3001\u6a21\u7cca\u8bcd\u7cbe\u786e\u5316\u3001\u8fb9\u754c\u573a\u666f stress-test\u3001\u4ee3\u7801\u4e0e\u53e3\u8ff0\u77db\u76fe\u6d6e\u73b0\u3002",
       "source": {
         "last_checked_at": "2026-11-05T00:33:20.234343+00:00",
         "last_commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
@@ -690,10 +800,21 @@
       }
     },
     "ecc-harness": {
-      "description": "ECC integration hub — documents the curated subset of ECC skills installed and how to reach for each",
+      "description": "ECC integration hub \u2014 documents the curated subset of ECC skills installed and how to reach for each",
       "source": {
         "notes": "Authored locally to document curation rationale for the 31 ECC sub-skills installed.",
         "type": "local"
+      }
+    },
+    "emil-design-eng": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
       }
     },
     "entry-point-analyzer": {
@@ -719,13 +840,24 @@
       }
     },
     "figgenie-paper-diagram": {
-      "description": "Draw publication-quality paper figures as SVG the way top venues draw them. Systems papers (OSDI, NSDI, SOSP, ASPLOS): architecture / overview figures distilled from 727 human-rated figures, and **mechanism figures** — how one part of a system works: a walkthrough with numbered steps, before/after or step-by-step frames, a state machine or decision flow, alternatives side by side, the anatomy of one component or data structure, a worked example with real values (\"架构图\", \"系统总览图\", \"画一张 overview 图\", \"论文插图\", \"机制图\", \"原理图\", \"示意图\", \"画一张 X 是怎么工作的图\", \"状态机 / 流程图\", \"before/after 对比图\", \"算例图\") — distilled from 986 rated mechanism figures. AI papers (ICLR, ICML, NeurIPS, CVPR, ACL, AAAI): the Figure 1 / teaser / overview figure — a stage pipeline, a model's anatomy, a side-by-side contrast, a worked walkthrough on real samples, a concept schematic, a benchmark or dataset overview, an agent interaction, a contribution mosaic (\"AI 顶会图\", \"Figure 1\", \"teaser 图\", \"方法总览图\", \"模型结构图\", \"框架图\", \"benchmark 总览\"), distilled from 3,274 labelled Figure 1s, 1,158 user ratings, 336 semantic records, 3,210 exemplars and a 998-part library. Workflow: intake → a natural-language brief the user confirms → figure spec → exemplars the user picks (AI family) → drawing plan → hand-drawn SVG that follows corpus layouts, palettes, visual encodings and a parts library → render / lint / look-and-fix loop → SVG + caption draft, then iterate on feedback. Use whenever the user wants such a figure for a paper or talk, asks how one should be laid out, coloured or annotated, wants an existing figure critiqued against the venue's conventions (\"把这张图重画/改风格\"), or asks for a named paper style (\"Charon 风格\"). Vector TeX formulas when the figure needs the paper's symbols; an editable PowerPoint deck on request (\"转成可编辑的 PPT\"). Not for data plots or charts.",
+      "description": "Draw publication-quality paper figures as SVG the way top venues draw them. Systems papers (OSDI, NSDI, SOSP, ASPLOS): architecture / overview figures distilled from 727 human-rated figures, and **mechanism figures** \u2014 how one part of a system works: a walkthrough with numbered steps, before/after or step-by-step frames, a state machine or decision flow, alternatives side by side, the anatomy of one component or data structure, a worked example with real values (\"\u67b6\u6784\u56fe\", \"\u7cfb\u7edf\u603b\u89c8\u56fe\", \"\u753b\u4e00\u5f20 overview \u56fe\", \"\u8bba\u6587\u63d2\u56fe\", \"\u673a\u5236\u56fe\", \"\u539f\u7406\u56fe\", \"\u793a\u610f\u56fe\", \"\u753b\u4e00\u5f20 X \u662f\u600e\u4e48\u5de5\u4f5c\u7684\u56fe\", \"\u72b6\u6001\u673a / \u6d41\u7a0b\u56fe\", \"before/after \u5bf9\u6bd4\u56fe\", \"\u7b97\u4f8b\u56fe\") \u2014 distilled from 986 rated mechanism figures. AI papers (ICLR, ICML, NeurIPS, CVPR, ACL, AAAI): the Figure 1 / teaser / overview figure \u2014 a stage pipeline, a model's anatomy, a side-by-side contrast, a worked walkthrough on real samples, a concept schematic, a benchmark or dataset overview, an agent interaction, a contribution mosaic (\"AI \u9876\u4f1a\u56fe\", \"Figure 1\", \"teaser \u56fe\", \"\u65b9\u6cd5\u603b\u89c8\u56fe\", \"\u6a21\u578b\u7ed3\u6784\u56fe\", \"\u6846\u67b6\u56fe\", \"benchmark \u603b\u89c8\"), distilled from 3,274 labelled Figure 1s, 1,158 user ratings, 336 semantic records, 3,210 exemplars and a 998-part library. Workflow: intake \u2192 a natural-language brief the user confirms \u2192 figure spec \u2192 exemplars the user picks (AI family) \u2192 drawing plan \u2192 hand-drawn SVG that follows corpus layouts, palettes, visual encodings and a parts library \u2192 render / lint / look-and-fix loop \u2192 SVG + caption draft, then iterate on feedback. Use whenever the user wants such a figure for a paper or talk, asks how one should be laid out, coloured or annotated, wants an existing figure critiqued against the venue's conventions (\"\u628a\u8fd9\u5f20\u56fe\u91cd\u753b/\u6539\u98ce\u683c\"), or asks for a named paper style (\"Charon \u98ce\u683c\"). Vector TeX formulas when the figure needs the paper's symbols; an editable PowerPoint deck on request (\"\u8f6c\u6210\u53ef\u7f16\u8f91\u7684 PPT\"). Not for data plots or charts.",
       "source": {
         "last_checked_at": "2026-11-23T00:48:53Z",
         "last_commit": "c136a6aeefc6f6fe11fc615a5199cca57be3322a",
         "path": "skills/figgenie-paper-diagram",
         "ref": "main",
         "repo": "https://github.com/Sleepy-Avacado/FigGenie-paper-diagram-skill.git",
+        "type": "git"
+      }
+    },
+    "find-animation-opportunities": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -737,6 +869,17 @@
         "path": "skills/finishing-a-development-branch",
         "ref": "main",
         "repo": "https://github.com/obra/superpowers.git",
+        "type": "git"
+      }
+    },
+    "fix-layout-shift": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -781,6 +924,17 @@
         "path": ".",
         "ref": "main",
         "repo": "https://github.com/sergiobanhos/generate-icons.git",
+        "type": "git"
+      }
+    },
+    "gestures": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -831,8 +985,8 @@
     "grill-with-docs": {
       "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "447ca70872026d5b79d6073a546dac082117fed7",
         "path": "skills/engineering/grill-with-docs",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -842,8 +996,8 @@
     "grilling": {
       "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
         "path": "skills/productivity/grilling",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -905,13 +1059,24 @@
       }
     },
     "impeccable": {
-      "description": "设计总监级前端 Skill（v4.8.2）：UX 审查、层级、排版、配色、动效、UX 文案、可访问性、响应式、空状态、边缘案例，可产出 DESIGN.md 与 tokens 设计系统。按 surface 模式（Persuade/Experience vs Operate/Read）调整投入强度，要求必须查看渲染结果后再验收。42 篇 reference 按动作分文档（audit/critique/polish/harden/animate/live 等）。",
+      "description": "\u8bbe\u8ba1\u603b\u76d1\u7ea7\u524d\u7aef Skill\uff08v4.8.2\uff09\uff1aUX \u5ba1\u67e5\u3001\u5c42\u7ea7\u3001\u6392\u7248\u3001\u914d\u8272\u3001\u52a8\u6548\u3001UX \u6587\u6848\u3001\u53ef\u8bbf\u95ee\u6027\u3001\u54cd\u5e94\u5f0f\u3001\u7a7a\u72b6\u6001\u3001\u8fb9\u7f18\u6848\u4f8b\uff0c\u53ef\u4ea7\u51fa DESIGN.md \u4e0e tokens \u8bbe\u8ba1\u7cfb\u7edf\u3002\u6309 surface \u6a21\u5f0f\uff08Persuade/Experience vs Operate/Read\uff09\u8c03\u6574\u6295\u5165\u5f3a\u5ea6\uff0c\u8981\u6c42\u5fc5\u987b\u67e5\u770b\u6e32\u67d3\u7ed3\u679c\u540e\u518d\u9a8c\u6536\u300242 \u7bc7 reference \u6309\u52a8\u4f5c\u5206\u6587\u6863\uff08audit/critique/polish/harden/animate/live \u7b49\uff09\u3002",
       "source": {
         "last_checked_at": "2026-11-11T00:35:56.135589+00:00",
         "last_commit": "f2baa414a87d9acf1e21ccf776bfaec0262ad6df",
         "path": ".hermes/skills/impeccable",
         "ref": "main",
         "repo": "https://github.com/pbakaus/impeccable.git",
+        "type": "git"
+      }
+    },
+    "improve-animations": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -1035,6 +1200,17 @@
         "type": "git"
       }
     },
+    "learn-taste": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
     "market-research": {
       "description": "Decision-oriented market research, competitive analysis, investor due diligence, and industry intelligence with source attribution. Anti-research-theater standards.",
       "source": {
@@ -1065,6 +1241,17 @@
         "path": "skills",
         "ref": "main",
         "repo": "https://github.com/Leonxlnx/taste-skill.git",
+        "type": "git"
+      }
+    },
+    "mobile-native": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -1154,6 +1341,17 @@
         "type": "git"
       }
     },
+    "pick-ui-library": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
     "plan-orchestrate": {
       "description": "Plan-then-orchestrate multi-step agent workflows",
       "source": {
@@ -1173,6 +1371,17 @@
         "path": "skills/planning-and-task-breakdown",
         "ref": "main",
         "repo": "https://github.com/addyosmani/agent-skills.git",
+        "type": "git"
+      }
+    },
+    "ponytail": {
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.",
+      "source": {
+        "last_checked_at": "2026-12-05T01:29:04Z",
+        "last_commit": "df9e89941d50",
+        "path": "skills/ponytail",
+        "ref": "main",
+        "repo": "https://github.com/DietrichGebert/ponytail.git",
         "type": "git"
       }
     },
@@ -1196,6 +1405,17 @@
         "path": "skills/prompt-optimizer",
         "ref": "main",
         "repo": "https://github.com/affaan-m/ECC.git",
+        "type": "git"
+      }
+    },
+    "prototype": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -1258,13 +1478,24 @@
       }
     },
     "remotion-motion-graphics": {
-      "description": "Create and edit professional motion graphics videos with Remotion (React-based video). Use this skill EVERY time the user wants to create a video, edit a video, animate something, build an intro/outro/logo animation, make a Reel/Short/promo/launch video, add text animations or captions to footage, composite images and B-roll into a video, or mentions Remotion, motion graphics, video rendering, or \"make this video look better/less generic\". Also trigger when editing an existing Remotion project or when the user complains their video looks basic, generic, or amateur — this skill contains the exact fixes. Always read this skill BEFORE writing any Remotion code.",
+      "description": "Create and edit professional motion graphics videos with Remotion (React-based video). Use this skill EVERY time the user wants to create a video, edit a video, animate something, build an intro/outro/logo animation, make a Reel/Short/promo/launch video, add text animations or captions to footage, composite images and B-roll into a video, or mentions Remotion, motion graphics, video rendering, or \"make this video look better/less generic\". Also trigger when editing an existing Remotion project or when the user complains their video looks basic, generic, or amateur \u2014 this skill contains the exact fixes. Always read this skill BEFORE writing any Remotion code.",
       "source": {
         "last_checked_at": "2026-11-23T00:48:53Z",
         "last_commit": "1dcbe5e3fc6cf970bd10d3cc05f0a8a5d19d0383",
         "path": "remotion-motion-graphics",
         "ref": "main",
         "repo": "https://github.com/haidrrrry/claude-remotion-skill.git",
+        "type": "git"
+      }
+    },
+    "remove-animations": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -1280,7 +1511,7 @@
       }
     },
     "research-ops": {
-      "description": "Research operations — sourcing, citation, archival",
+      "description": "Research operations \u2014 sourcing, citation, archival",
       "source": {
         "last_checked_at": "2026-10-27T00:55:43Z",
         "last_commit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
@@ -1288,6 +1519,17 @@
         "path": "skills/research-ops",
         "ref": "main",
         "repo": "https://github.com/affaan-m/ECC.git",
+        "type": "git"
+      }
+    },
+    "review-animations": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
         "type": "git"
       }
     },
@@ -1370,7 +1612,7 @@
       }
     },
     "skill-authoring-guide": {
-      "description": "教授如何编写高质量、可复用的 Agent Skill（SKILL.md），含评估工程体系（A/B测试、量化断言、聚合基准、方差分析）和 Description 优化。已合并 Anthropic 官方 skill-creator 的评估工具化内容，无需单独安装 skill-creator。",
+      "description": "\u6559\u6388\u5982\u4f55\u7f16\u5199\u9ad8\u8d28\u91cf\u3001\u53ef\u590d\u7528\u7684 Agent Skill\uff08SKILL.md\uff09\uff0c\u542b\u8bc4\u4f30\u5de5\u7a0b\u4f53\u7cfb\uff08A/B\u6d4b\u8bd5\u3001\u91cf\u5316\u65ad\u8a00\u3001\u805a\u5408\u57fa\u51c6\u3001\u65b9\u5dee\u5206\u6790\uff09\u548c Description \u4f18\u5316\u3002\u5df2\u5408\u5e76 Anthropic \u5b98\u65b9 skill-creator \u7684\u8bc4\u4f30\u5de5\u5177\u5316\u5185\u5bb9\uff0c\u65e0\u9700\u5355\u72ec\u5b89\u88c5 skill-creator\u3002",
       "source": {
         "notes": "No clear GitHub upstream source was found during initialization.",
         "type": "local"
@@ -1470,7 +1712,7 @@
       }
     },
     "stack-diagram": {
-      "description": "Create cloud-architecture-style diagrams of tech stacks, system architectures, infra layouts, and service topologies — with real brand logos, grouped containers, and clean orthogonal arrows — delivered as self-contained HTML, a PNG image, a React/TSX component, or a live artifact. Use this skill whenever the user asks for an architecture / system / stack / infra diagram, a tech-stack overview, a service topology, a cloud-vendor-style diagram, or wants tech logos arranged into a picture of how their services connect — in any language, even if they don't name an output format, and even if the tools involved aren't cloud services.",
+      "description": "Create cloud-architecture-style diagrams of tech stacks, system architectures, infra layouts, and service topologies \u2014 with real brand logos, grouped containers, and clean orthogonal arrows \u2014 delivered as self-contained HTML, a PNG image, a React/TSX component, or a live artifact. Use this skill whenever the user asks for an architecture / system / stack / infra diagram, a tech-stack overview, a service topology, a cloud-vendor-style diagram, or wants tech logos arranged into a picture of how their services connect \u2014 in any language, even if they don't name an output format, and even if the tools involved aren't cloud services.",
       "source": {
         "last_checked_at": "2026-11-18T00:44:19Z",
         "last_commit": "85ff93b92f69bf400337b9d9edc310650493ee59",
@@ -1558,8 +1800,8 @@
     "teach": {
       "description": "Teach the user a new skill or concept, within this workspace.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "ad5400b930b297b0c0cb231ff1ffe42a7da666aa",
         "path": "skills/productivity/teach",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -1612,11 +1854,22 @@
         "type": "git"
       }
     },
+    "to-tickets": {
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "source": {
+        "last_checked_at": "2026-12-07T00:38:14Z",
+        "last_commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+        "path": "skills/engineering/to-tickets",
+        "ref": "main",
+        "repo": "https://github.com/mattpocock/skills.git",
+        "type": "git"
+      }
+    },
     "triage": {
       "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
         "path": "skills/engineering/triage",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
@@ -1742,7 +1995,7 @@
       }
     },
     "unslop": {
-      "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New ✨\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.",
+      "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New \u2728\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.",
       "source": {
         "last_checked_at": "2026-11-20T00:31:35Z",
         "last_commit": "5cd3b65ceed91782f9d339d3d2eff834fdaf5495",
@@ -1807,6 +2060,17 @@
         "type": "git"
       }
     },
+    "wayfinder": {
+      "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+      "source": {
+        "last_checked_at": "2026-12-07T00:39:19Z",
+        "last_commit": "e007eb33b5fe650cfbadfac8568a49e453a6204a",
+        "path": "skills/engineering/wayfinder",
+        "ref": "main",
+        "repo": "https://github.com/mattpocock/skills.git",
+        "type": "git"
+      }
+    },
     "web-artifacts-builder": {
       "source": {
         "last_checked_at": "",
@@ -1818,7 +2082,7 @@
       }
     },
     "wizard": {
-      "description": "生成交互式 bash 向导，把只有人类能做的步骤脚本化：逐段开 URL、说明点哪里/复制什么、捕获值写入 .env 或 gh secret、每步确认、显示剩余阶段。基于 template.sh（原生支持 WSL 打开链接、隐藏密钥输入、幂等 .env upsert）。",
+      "description": "\u751f\u6210\u4ea4\u4e92\u5f0f bash \u5411\u5bfc\uff0c\u628a\u53ea\u6709\u4eba\u7c7b\u80fd\u505a\u7684\u6b65\u9aa4\u811a\u672c\u5316\uff1a\u9010\u6bb5\u5f00 URL\u3001\u8bf4\u660e\u70b9\u54ea\u91cc/\u590d\u5236\u4ec0\u4e48\u3001\u6355\u83b7\u503c\u5199\u5165 .env \u6216 gh secret\u3001\u6bcf\u6b65\u786e\u8ba4\u3001\u663e\u793a\u5269\u4f59\u9636\u6bb5\u3002\u57fa\u4e8e template.sh\uff08\u539f\u751f\u652f\u6301 WSL \u6253\u5f00\u94fe\u63a5\u3001\u9690\u85cf\u5bc6\u94a5\u8f93\u5165\u3001\u5e42\u7b49 .env upsert\uff09\u3002",
       "source": {
         "last_checked_at": "2026-11-10T00:31:38.240296+00:00",
         "last_commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
@@ -1828,11 +2092,22 @@
         "type": "git"
       }
     },
+    "write-swift": {
+      "description": "",
+      "source": {
+        "last_checked_at": "2026-12-08T00:45:30Z",
+        "last_commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+        "path": "skills",
+        "ref": "main",
+        "repo": "https://github.com/emilkowalski/skills.git",
+        "type": "git"
+      }
+    },
     "writing-for-agents": {
       "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
       "source": {
-        "last_checked_at": "2026-12-03T01:09:59Z",
-        "last_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "last_checked_at": "2026-12-03T01:20:39Z",
+        "last_commit": "321658273cb1d20b76026717d027d505790106d4",
         "path": "skills/productivity/writing-for-agents",
         "ref": "main",
         "repo": "https://github.com/mattpocock/skills.git",
