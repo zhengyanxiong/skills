@@ -388,6 +388,18 @@
         "type": "git"
       }
     },
+    "book-to-skill": {
+      "description": "Converts books/documents (PDF/EPUB/DOCX/HTML/MD/TXT/RTF/MOBI) into structured agent skills (frameworks/principles/techniques/anti-patterns). Self-contained: SKILL.md + scripts/extract.py + book_to_skill Python pkg.",
+      "source": {
+        "last_checked_at": "2026-12-13T04:39:02Z",
+        "last_commit": "9b81bceb3ea9637e1aaadc600957753a462c0054",
+        "notes": "default branch master; self-contained skill (SKILL.md calls scripts/extract.py which imports book_to_skill pkg). deps via pyproject optional-extras (pdf/epub/docx/rtf/html; docling heavy-optional). collected SKILL.md+book_to_skill+references+scripts+tools+pyproject; skipped distribution/GENERATION.",
+        "path": ".",
+        "ref": "master",
+        "repo": "https://github.com/virgiliojr94/book-to-skill.git",
+        "type": "git"
+      }
+    },
     "brainstorming": {
       "description": "Shape creative or product ideas into implementation-ready designs before coding, including requirements, tradeoffs, and approval gates.",
       "source": {
