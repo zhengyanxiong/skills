@@ -750,6 +750,17 @@
         "type": "git"
       }
     },
+    "cli-anything-hermes": {
+      "description": "Use when the user wants Hermes Agent to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Hermes without changing the generated Python harness format.",
+      "source": {
+        "last_checked_at": "2026-12-16T00:40:45Z",
+        "last_commit": "ff9cbbbc221d2562be74d33432faf5917961d564",
+        "path": "hermes-skill",
+        "ref": "main",
+        "repo": "https://github.com/HKUDS/CLI-Anything.git",
+        "type": "git"
+      }
+    },
     "cli-anything-inkscape": {
       "description": "Command-line interface for Inkscape - A stateful command-line interface for vector graphics editing, following the same patterns as the GI...",
       "source": {
