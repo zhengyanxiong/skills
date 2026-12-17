@@ -297,7 +297,7 @@ def link_status(local_skill: Path, link_path: Path) -> LinkStatus:
     except PermissionError:
         target_exists = False
     if not target_exists:
-        return LinkStatus("broken", _normalize_path(target))
+        return LinkStatus("broken", _normalize_path(target), "link target does not exist")
     resolved = _normalize_path(target.resolve())
     if same_path(resolved, local_skill):
         return LinkStatus("linked", resolved)
@@ -368,7 +368,10 @@ def install(root: Path, registry: dict[str, Path], agent: str | None, skill_name
                 continue
             if status.state != "missing":
                 failed = True
-                print(f"error: {agent_name}/{skill.name} is {status.state}; expected missing or linked")
+                reason = f" ({status.message})" if status.message else ""
+                print(f"error: {agent_name}/{skill.name} is {status.state}{reason}; expected missing or linked")
+                print(f"  inspect: ls -ld {link_path}")
+                print(f"  fix: rm -rf {link_path} && ./skills install --agent {agent_name} --skill {skill.name}")
                 continue
             kind = create_link(skill.path, link_path)
             suffix = "" if kind == "symlink" else f" ({kind})"
@@ -389,7 +392,8 @@ def uninstall(root: Path, registry: dict[str, Path], agent: str | None, skill_na
                 continue
             if status.state != "linked":
                 failed = True
-                print(f"error: {agent_name}/{skill.name} is {status.state}; refusing to remove")
+                reason = f" ({status.message})" if status.message else ""
+                print(f"error: {agent_name}/{skill.name} is {status.state}{reason}; refusing to remove")
                 continue
             remove_link(link_path)
             print(f"{skill.name}\t{agent_name}\tuninstalled")
