@@ -321,6 +321,28 @@
         "type": "git"
       }
     },
+    "archify": {
+      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid and trace repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps and relationships. Investigate repository architecture, coupling and refactoring scope with Code Analysis. Add guided stories and video to native diagrams. For page or explainer requests (做成一页, 用页面讲), turn the answer into a one-page Explainer with the conclusion first, structured panels, native diagrams and charts. By default, briefly offer a page for a complex flow, diagnosis, comparison or test/review report and generate only on request. Set [archify explainer: on-demand] to silence offers or [archify explainer: proactive] to generate for eligible answers unasked. Not for dashboards.",
+      "source": {
+        "last_checked_at": "2026-12-17T00:33:45Z",
+        "last_commit": "716b44ba0c62433f9cf897070dbb61d989f46dae",
+        "path": "archify",
+        "ref": "main",
+        "repo": "https://github.com/tt-a1i/archify.git",
+        "type": "git"
+      }
+    },
+    "archify-pr": {
+      "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+      "source": {
+        "last_checked_at": "2026-12-17T00:33:45Z",
+        "last_commit": "98ca311b23c457f831cc03a2f95b7a80de6934ba",
+        "path": "archify-pr",
+        "ref": "main",
+        "repo": "https://github.com/tt-a1i/archify.git",
+        "type": "git"
+      }
+    },
     "ask-emil": {
       "description": "",
       "source": {
@@ -1405,6 +1427,17 @@
         "path": "skills/csharp-testing",
         "ref": "main",
         "repo": "https://github.com/affaan-m/ECC.git",
+        "type": "git"
+      }
+    },
+    "darwin-skill": {
+      "description": "达尔文.skill (Darwin Skill 3.0): evolves and scores SKILL.md files. Use on: 优化skill, skill评分, skill打分, skill体检, 自动优化, 达尔文, darwin, optimize skill. Runs a skill against a bare-model baseline, blind-judges the real outputs, keeps only edits that measurably help and reverts the rest; 9-dim rubric, held-out tests, git rollback, human checkpoints.",
+      "source": {
+        "last_checked_at": "2026-12-17T00:33:45Z",
+        "last_commit": "92669bde044441ad025b7ea223ae5523b84642b9",
+        "path": ".",
+        "ref": "master",
+        "repo": "https://github.com/alchaincyf/darwin-skill.git",
         "type": "git"
       }
     },
