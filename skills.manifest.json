@@ -509,6 +509,18 @@
         "type": "local"
       }
     },
+    "career-ops": {
+      "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+      "source": {
+        "last_checked_at": "2026-12-24T00:38:43Z",
+        "last_commit": "c150844a9fbbbe33ea4c0a17adf3cd7705776fda",
+        "notes": "project-shaped skill: SKILL.md is a router; runtime lives in repo (AGENTS.md + modes/ + root *.mjs). Collected repo subset (21MB/1032 files): skipped tests/employers/docs/web/dashboard/evals/test-fixtures, per-CLI mirror dirs (SKILL.md copies), README translations, CHANGELOG. To run: Node >=22.19, npm install in this dir. Root SKILL.md = .agents/skills/career-ops/SKILL.md (newest variant).",
+        "path": ".",
+        "ref": "main",
+        "repo": "https://github.com/career-ops-hq/career-ops.git",
+        "type": "git"
+      }
+    },
     "caveman": {
       "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
       "source": {
