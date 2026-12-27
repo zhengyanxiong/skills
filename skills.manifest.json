@@ -2159,6 +2159,30 @@
         "type": "git"
       }
     },
+    "open-code-review": {
+      "description": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider. Produces line-level findings and explains the behavior and impact of workspace and committed changes by default. Fixes code only when requested. Use when the user wants native mode or has an OCR provider configured. To use the host agent's model without separate OCR credentials, choose open-code-review-delegate instead.",
+      "source": {
+        "last_checked_at": "2026-12-27T05:25:12Z",
+        "last_commit": "9407844d4702e035f59ae0d53e9cb9373cdbbe4f",
+        "notes": "Aliyun Open Code Review (OCR) native mode. Requires `ocr` CLI (npm i -g @alibaba-group/open-code-review) + configured LLM provider; PR mode also needs python3 + gh. Includes scripts/review_pr.py.",
+        "path": "skills/open-code-review",
+        "ref": "main",
+        "repo": "https://github.com/alibaba/open-code-review.git",
+        "type": "git"
+      }
+    },
+    "open-code-review-delegate": {
+      "description": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. OCR's CLI selects files and resolves rules; the host reviews them for defects and explains changes that affect users or callers. Use when the user has no separate API key for OCR or wants to reuse their coding-agent subscription or model setup. For OCR's full native pipeline with its own model provider, choose open-code-review instead.",
+      "source": {
+        "last_checked_at": "2026-12-27T05:25:12Z",
+        "last_commit": "6cce52f5a2905cf697864aef80c86d2c0986faf9",
+        "notes": "Aliyun OCR delegate mode: OCR CLI selects files/rules, host agent's model reviews. Requires `ocr` CLI, no OCR API key needed.",
+        "path": "skills/open-code-review-delegate",
+        "ref": "main",
+        "repo": "https://github.com/alibaba/open-code-review.git",
+        "type": "git"
+      }
+    },
     "output-skill": {
       "description": "",
       "source": {
